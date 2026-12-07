@@ -23,3 +23,9 @@ jobs:
 
       - name: Check Python Syntax
         run: python -m compileall -q vote
+
+      - name: Install Bandit Security Scanner
+        run: pip install bandit
+
+      - name: Run Bandit Security Scan
+        run: bandit -r vote -f txt
